@@ -56,5 +56,5 @@ Currently organizing and publishing projects focused on:
 - Databricks and Spark
 - Data Lake and Lakehouse architectures
 
-
+Git and GitHub studies in progress.
 
