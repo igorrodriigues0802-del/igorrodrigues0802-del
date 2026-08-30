@@ -57,4 +57,4 @@ Currently organizing and publishing projects focused on:
 - Data Lake and Lakehouse architectures
 
 
-_Last updated: August 2026_
+
