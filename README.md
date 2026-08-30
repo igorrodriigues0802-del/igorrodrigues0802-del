@@ -55,3 +55,6 @@ Currently organizing and publishing projects focused on:
 - ETL / ELT pipelines
 - Databricks and Spark
 - Data Lake and Lakehouse architectures
+
+
+_Last updated: August 2026_
